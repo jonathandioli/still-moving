@@ -201,7 +201,8 @@ p { margin: 0 0 1.2em; }
 .signup--full .signup__msg { text-align: center; margin-left: 0; }
 
 /* ---------- Arrow band ---------- */
-.arrow-band { padding: 8px 0 0; }
+.arrow-band { padding: 96px 0 0; }
+.arrow-band + .cta { padding-top: 32px; }
 .arrow-band__img {
   width: min(520px, 78vw);
   height: auto;
@@ -213,7 +214,7 @@ p { margin: 0 0 1.2em; }
 
 /* ---------- Sections ---------- */
 section { padding: 96px 0; }
-.setup { padding-top: 40px; }
+.setup { padding-top: 72px; }
 .big {
   font-family: var(--serif);
   font-style: italic;
