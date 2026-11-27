@@ -7,7 +7,9 @@
   <meta name="description" content="In October 2023, Jonathan Dioli woke up and the ceiling fan above his bed was double. Still Moving is the story of what came next. Coming February 2027, for Rare Disease Day. Join the list to hear when it launches.">
   <meta property="og:title" content="Still Moving — a memoir by Jonathan Dioli">
   <meta property="og:description" content="It started with a ceiling fan. A story of what it takes to keep going.">
-  <meta property="og:image" content="/assets/og.jpg">
+  <meta property="og:image" content="https://thestillmovingbook.com/assets/og.jpg">
+  <meta property="og:url" content="https://thestillmovingbook.com/">
+  <link rel="canonical" href="https://thestillmovingbook.com/">
   <meta property="og:type" content="book">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
@@ -118,8 +120,12 @@
 
   <section class="author">
     <div class="wrap author__grid">
-      <!-- Author photo slot: add <img src="/assets/author.jpg" alt="Jonathan Dioli"> inside .author__photo -->
-      <div class="author__photo reveal" hidden></div>
+      <figure class="author__photo reveal">
+        <picture>
+          <source type="image/webp" srcset="/assets/family-640.webp 640w, /assets/family-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 520px">
+          <img src="/assets/family-640.jpg" srcset="/assets/family-640.jpg 640w, /assets/family-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 520px" width="1200" height="900" loading="lazy" decoding="async" alt="Jonathan and Katie on their couch at home with their son, their daughter and Chloe, their cavapoo, all smiling.">
+        </picture>
+      </figure>
       <div class="author__text">
         <h2 class="section-label reveal">About the author</h2>
         <p class="reveal">
