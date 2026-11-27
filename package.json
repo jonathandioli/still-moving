@@ -1,0 +1,6 @@
+{
+  "name": "still-moving",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
