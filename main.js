@@ -1,4 +1,5 @@
 (function () {
+  // Below-the-fold content fades in on scroll; the top of the page never waits for this script
   document.documentElement.classList.add("js");
 
   // Footer year
